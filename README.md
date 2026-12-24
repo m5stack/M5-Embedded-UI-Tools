@@ -17,7 +17,9 @@ MooncakeUI is an Agent-native C++20 graphics engine and UI toolkit for embedded 
 </p>
 
 <p align="center">
-  <a href="https://forairaaaaa.github.io/mooncake-ui/"><strong>Live WASM Workbench</strong></a>
+  <a href="https://forairaaaaa.github.io/mooncake-ui-showcase/"><strong>MooncakeUI Showcase</strong></a>
+  ·
+  <a href="https://forairaaaaa.github.io/mooncake-ui/">Live Examples</a>
   ·
   <a href="examples/apps">Example Sources</a>
 </p>
